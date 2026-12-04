@@ -1,10 +1,11 @@
 <div align="center">
   <h1>Kimi Code Russian Patcher</h1>
+  <img src="launcher/kimi-ru-icon.png" alt="Kimi Russian Patcher icon" width="96">
   <p><strong>A safe, self-contained Russian localization tool for Kimi Code Desktop on Windows x64.</strong></p>
   <p>No Node.js. No Python. No administrator rights. Your original files can always be restored.</p>
   <p>
     <a href="README.ru.md">Русская версия</a> ·
-    <a href="https://github.com/mdn77/kimi-code-ru-patcher/releases/tag/v1.1.0">Download v1.1.0</a> ·
+    <a href="https://github.com/mdn77/kimi-code-ru-patcher/releases/tag/v1.2.0">Download v1.2.0</a> ·
     <a href="#verification">Verification</a>
   </p>
   <p>
@@ -19,19 +20,19 @@
 
 ## Download and install
 
-**[Download KimiCode-Russian-Patcher-1.1.0-win-x64.zip](https://github.com/mdn77/kimi-code-ru-patcher/releases/download/v1.1.0/KimiCode-Russian-Patcher-1.1.0-win-x64.zip)**
+**[Download KimiCode-Russian-Patcher-1.2.0-win-x64.zip](https://github.com/mdn77/kimi-code-ru-patcher/releases/download/v1.2.0/KimiCode-Russian-Patcher-1.2.0-win-x64.zip)**
 
-1. Fully close Kimi Code, including its tray icon.
-2. Extract the ZIP into a separate folder.
-3. Run `check-ru.cmd` to inspect compatibility without changing any files.
-4. Run `install-ru.cmd` and wait for `"ok":true`.
-5. Start Kimi Code. The `English` language option is now labelled `Русский`.
+### Recommended: graphical launcher
 
-For a custom installation folder:
+1. Extract the ZIP into a separate folder.
+2. Run `Kimi Russian Patcher.exe`.
+3. Click **Install Russian**. If Kimi Code is open, the launcher offers to close it gracefully first.
+4. A large success panel appears. Click **Open Kimi Code**.
+5. In Settings → General → Language, Russian is now available.
 
-```bat
-install-ru.cmd "D:\Programs\Kimi Code"
-```
+No terminal and no "press any key" step. To return to English, use **Restore English** in the same window; this restores the exact original files.
+
+### Command-line fallback
 
 | Command file | Purpose | Changes files? |
 |---|---|---|
@@ -39,8 +40,15 @@ install-ru.cmd "D:\Programs\Kimi Code"
 | `install-ru.cmd` | Creates backups and applies the Russian localization | Yes, safely |
 | `restore-ru.cmd` | Restores every original file from the backup | Yes, rollback |
 
+For a custom installation folder:
+
+```bat
+install-ru.cmd "D:\Programs\Kimi Code"
+```
+
 ## What you get
 
+- Graphical Windows launcher with custom icon and clear success confirmation.
 - **3,563 dictionary entries** covering the renderer, native menus, dialogs, tray, jump list and screenshot tools.
 - Russian plural forms, including the 11–14 exceptions.
 - JavaScript patching through an **AST parser**, not blind text replacement.
@@ -48,7 +56,9 @@ install-ru.cmd "D:\Programs\Kimi Code"
 - SHA-256 backups, idempotent installation and complete rollback.
 - No runtime dependencies: the patcher uses the Electron executable already shipped with Kimi Code.
 
-Unknown or newly introduced strings remain unchanged instead of breaking the application. Chinese stays available. Russian uses the English language slot until you restore the original files.
+Unknown or newly introduced strings remain unchanged instead of breaking the application. Chinese stays available. Russian uses the English language slot in this unofficial patcher so it can support different versions; **Restore English** returns the original files exactly.
+
+The source localization proposed to Kimi Code adds Russian as a third locale instead, so English remains available there.
 
 ## Screenshots
 
