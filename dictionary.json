@@ -16998,7 +16998,7 @@
     },
     {
       "key": "worktreeSession.createdFrom",
-      "en": "Created from {ref}",
+      "en": "Worktree from {ref}",
       "ru": "Создано из {ref}"
     },
     {
@@ -17057,16 +17057,6 @@
       "ru": "Запрос статуса PR завершился по тайм-ауту. PR временно недоступен."
     },
     {
-      "key": "worktreeSession.refreshErrorTitle",
-      "en": "Status Not Updated",
-      "ru": "Статус не обновлён"
-    },
-    {
-      "key": "worktreeSession.refreshErrorBody",
-      "en": "Refresh timed out. The data below is from the previous update.",
-      "ru": "Обновление завершилось по тайм-ауту. Ниже приведены данные из предыдущего обновления."
-    },
-    {
       "key": "worktreeSession.retry",
       "en": "Retry",
       "ru": "Повторить"
@@ -17085,11 +17075,6 @@
       "key": "worktreeSession.copyFailed",
       "en": "Copy failed",
       "ru": "Не удалось скопировать"
-    },
-    {
-      "key": "worktreeSession.refresh",
-      "en": "Refresh",
-      "ru": "Обновить"
     },
     {
       "key": "worktreeSession.showError",

@@ -4,7 +4,7 @@
   <p>No Node.js. No Python. No administrator rights. Your original files can always be restored.</p>
   <p>
     <a href="README.ru.md">Русская версия</a> ·
-    <a href="https://github.com/mdn77/kimi-code-ru-patcher/releases/tag/v1.0.1">Download v1.0.1</a> ·
+    <a href="https://github.com/mdn77/kimi-code-ru-patcher/releases/tag/v1.1.0">Download v1.1.0</a> ·
     <a href="#verification">Verification</a>
   </p>
   <p>
@@ -19,7 +19,7 @@
 
 ## Download and install
 
-**[Download KimiCode-Russian-Patcher-1.0.1-win-x64.zip](https://github.com/mdn77/kimi-code-ru-patcher/releases/download/v1.0.1/KimiCode-Russian-Patcher-1.0.1-win-x64.zip)**
+**[Download KimiCode-Russian-Patcher-1.1.0-win-x64.zip](https://github.com/mdn77/kimi-code-ru-patcher/releases/download/v1.1.0/KimiCode-Russian-Patcher-1.1.0-win-x64.zip)**
 
 1. Fully close Kimi Code, including its tray icon.
 2. Extract the ZIP into a separate folder.
@@ -41,7 +41,7 @@ install-ru.cmd "D:\Programs\Kimi Code"
 
 ## What you get
 
-- **3,566 dictionary entries** covering the renderer, native menus, dialogs, tray, jump list and screenshot tools.
+- **3,563 dictionary entries** covering the renderer, native menus, dialogs, tray, jump list and screenshot tools.
 - Russian plural forms, including the 11–14 exceptions.
 - JavaScript patching through an **AST parser**, not blind text replacement.
 - Version detection and a compatibility dry-run.
@@ -77,7 +77,7 @@ Keep this folder if you want to restore the original files later. Official updat
 
 | Item | Status |
 |---|---|
-| Tested version | Kimi Code Desktop **1.5.1** |
+| Tested version | Kimi Code Desktop **1.6.0** |
 | Operating system | Windows x64, per-user installation |
 | Other compatible versions | Use `check-ru.cmd` first |
 | Unknown strings | Left unchanged |
@@ -86,15 +86,15 @@ Keep this folder if you want to restore the original files later. Official updat
 
 ## Verification
 
-The release was tested on an isolated copy of official Kimi Code Desktop 1.5.1, never on the running user installation.
+The release was tested on an isolated copy of official Kimi Code Desktop 1.6.0, never on the running user installation.
 
 | Check | Result |
 |---|---|
-| Dry-run | **3,134 replacements in 8 files**, zero JavaScript parsing errors |
+| Dry-run | **3,428 replacements in 9 files**, zero JavaScript parsing errors |
 | Archive integrity | All **4,272 packed files** read successfully after installation |
 | UI smoke test | Russian renderer opened in Chrome with no JavaScript errors |
 | Idempotence | A second installation does not duplicate changes |
-| Rollback | All 8 files restored with matching SHA-256 hashes |
+| Rollback | All 9 files restored with matching SHA-256 hashes |
 | Published artifact | Downloaded ZIP hash and dry-run verified again |
 
 ## Build from source
